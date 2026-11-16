@@ -35,6 +35,4 @@ W﻿hile you can drop your donations off at our office, you can also drop donati
 
 \*﻿ Carrollton Utilities
 
-
-
-Thank you for helping those less fortunate this Holiday season!!!
+Thank you for helping those less fortunate this Holiday season!!
